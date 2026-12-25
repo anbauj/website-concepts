@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Designed and built by Daksh Jain, 2026. https://dakshjain-indol.vercel.app/ --><head><meta charset="utf-8">
+<title>Handmade parad shivlings: website concept</title>
+<meta name="description" content="Website for a maker of handmade parad shivlings and jewellery: a scroll walk through a carved stone temple, with an enquiry builder.">
+<meta name="author" content="Daksh Jain">
+<meta property="og:type" content="website"><meta property="og:title" content="Handmade shivlings website · Daksh Jain"><meta property="og:description" content="A walk through a carved temple that ends in a ready-to-send enquiry.">
+<meta property="og:url" content="https://anbauj.github.io/website-concepts/parad/"><meta property="og:image" content="https://anbauj.github.io/website-concepts/parad/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23080706'/%3E%3Cpath d='M10 7h6a9 9 0 0 1 0 18h-6zM14 11v10h2a5 5 0 0 0 0-10z' fill='%23e8c9a8'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+:root{color-scheme:dark;--n:#120b07;--st:#241710;--go:#dcb25a;--iv:#f7ecd9;--ku:#5e1212;--as:#e5dfd4;--ink:#23130c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--n);color:var(--iv);font:18.5px/1.62 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.sr{font-family:"Tiro Devanagari Hindi",Georgia,serif;font-weight:400;line-height:1.14;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4vw,56px)}h3{font-size:clamp(24px,2vw,29px)}p{margin:0;text-wrap:pretty}
+img,canvas,svg{display:block}img{max-width:100%;height:auto}button,input,textarea{font:inherit;color:inherit}a{color:inherit}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:3px 28px 0;border:1px solid var(--go);border-radius:3px;background:var(--go);color:var(--ink);font-weight:600;font-size:18px;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.b:hover{background:#edc873}.b.o{background:none;color:var(--iv)}.b.o:hover{background:#dcb25a26}
+:focus-visible{outline:3px solid var(--go);outline-offset:3px}.lt :focus-visible{outline-color:var(--ku)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:fixed;z-index:30;inset:0 0 auto;height:58px;display:flex;align-items:center;gap:clamp(4px,2vw,20px);padding:0 max(4vw,14px);background:#120b07f0;border-bottom:1px solid #dcb25a73}
+header>*{min-height:46px;display:flex;align-items:center;border:0;background:none;color:var(--iv);padding:3px 8px 0;font-size:16.5px;text-decoration:none;cursor:pointer;white-space:nowrap}header>*:hover{color:var(--go)}
+header .sr{margin-right:auto;font-size:25px;color:var(--go);padding-left:0}
+#trip{height:1110vh;height:1110svh;position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--n)}
+.l{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#wall{height:var(--hw);width:calc(100% + var(--hw)*1.6);background:url(img/wall.webp) 0 0/calc(var(--hw)*1.6) 100% repeat-x;will-change:transform}
+#wall::after{content:"";position:absolute;inset:auto 0 0;height:16%;background:linear-gradient(#120b0700,#120b07)}
+.lamp{position:absolute;left:0;top:0;width:calc(var(--hw)*1.5);height:calc(var(--hw)*1.5);margin:calc(var(--hw)*-.75);border-radius:50%;background:radial-gradient(closest-side,#ffb0554d,#ff9a3c1f 45%,#ff9a3c00);mix-blend-mode:screen;will-change:transform}
+.ob{position:absolute;left:0;top:0;will-change:transform,opacity;visibility:hidden}.ob img{width:100%}
+.ob.s::before{content:"";position:absolute;left:8%;right:4%;bottom:-3%;height:12%;border-radius:50%;background:radial-gradient(closest-side,#080301,#08030100)}.ob.s img{position:relative;filter:saturate(.88) brightness(.97)}
+.ni{overflow:hidden;--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 121.4' preserveAspectRatio='none'%3E%3Cpath d='M0 121.4V48C0 40 3 37 6 33C4 24 12 20 19 20C20 11 30 9 36 10C41 9 47 5 50 0C53 5 59 9 64 10C70 9 80 11 81 20C88 20 96 24 94 33C97 37 100 40 100 48V121.4Z'/%3E%3C/svg%3E");-webkit-mask:var(--m) 0 0/100% 100%;mask:var(--m) 0 0/100% 100%}
+.ni canvas{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.03)}.ni::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 calc(var(--hw)*.09) calc(var(--hw)*.025) #120b07d9}
+#pil{position:absolute;left:0;top:-3%;height:106%;width:auto;max-width:none;will-change:transform}
+.sh{position:absolute;inset:0;opacity:0}#shL{background:linear-gradient(90deg,#120b07f2 20%,#120b07c7 42%,#120b0700 66%)}#shR{background:linear-gradient(270deg,#120b07f2 20%,#120b07c7 42%,#120b0700 66%)}#shC{background:linear-gradient(90deg,#120b07f2 14%,#120b0700 38%,#120b0700 62%,#120b07f2 86%)}
+.t{position:absolute;z-index:6;top:53%;translate:0 -50%;width:min(480px,38vw);opacity:0;visibility:hidden}
+.t.L{left:max(7vw,18px)}.t.R{right:max(7vw,18px)}
+.t .sr{display:block;font-size:clamp(54px,6.4vw,92px);line-height:1.25;color:var(--go)}.t h1{font-size:clamp(44px,5.6vw,82px);line-height:1.06}.t p{margin-top:16px;font-size:clamp(18px,1.5vw,21px)}.t .b{margin-top:26px}
+.t .v{font-family:"Tiro Devanagari Hindi",serif;color:var(--go);font-size:clamp(20px,1.75vw,25px);line-height:1.6}
+.w{opacity:0;transition:opacity .7s}.w.on{opacity:1}
+#t6{width:min(300px,26vw)}#num{color:var(--go);font-size:clamp(56px,7.4vw,108px);line-height:1.2;display:block;white-space:nowrap}
+#ws{position:absolute;z-index:6;right:max(7vw,18px);top:53%;translate:0 -50%;width:250px;display:grid;gap:10px;opacity:0;visibility:hidden}
+#ws button{min-height:50px;border:1px solid var(--go);background:#120b07b3;border-radius:3px;padding:3px 16px 0;cursor:pointer}#ws button[aria-pressed=true]{background:var(--iv);color:var(--ink);border-color:var(--iv);font-weight:600}#ws .b{white-space:nowrap;padding-inline:10px}#ws p{font-size:15px;line-height:1.4}
+#dy{position:absolute;z-index:8;left:50%;bottom:12px;translate:-50% 0;display:flex}#dy button{width:44px;height:48px;padding:6px;border:0;background:none;cursor:pointer}#dy svg{width:100%;height:100%;overflow:visible}
+#dy .f{opacity:0;transform-origin:20px 20px;transition:opacity .6s;filter:drop-shadow(0 0 5px #ff9d2e)}#dy .on .f{opacity:1;animation:fl 1.7s infinite alternate}#dy button:nth-child(even) .f{animation-duration:2.1s}@keyframes fl{0%{transform:scale(1,.94) rotate(-2deg)}50%{transform:scale(.94,1.06) rotate(2deg)}100%{transform:scale(1.03,.97)}}
+@media(max-aspect-ratio:1/1){
+.t.L,.t.R,#t6{left:20px;right:20px;width:auto;top:calc(var(--hw)*.955);translate:none}.t .sr{font-size:42px;line-height:1.3}.t h1{font-size:42px}.t h2{font-size:29px}.t p{margin-top:8px;font-size:17.5px;line-height:1.5}.t .v{font-size:19px}.t .b{margin-top:16px}
+.sh{display:none}#t6 h2{display:none}#num{font-size:46px;line-height:1.2}#t6 p{margin-top:0}#ws{left:20px;right:20px;width:auto;top:auto;bottom:64px;translate:none;grid-template-columns:repeat(3,1fr);gap:8px}#ws .b,#ws p{grid-column:1/-1}#ws p{font-size:14px}
+header>*{padding:3px 6px 0;font-size:16px}header{gap:2px}header .sr{font-size:clamp(20px,6vw,25px)}#dy{bottom:4px}}
+</style>
+<header><a class="sr" href="#trip" aria-label="Parad, back to top">पारद Parad</a><button id="snd" aria-pressed="false">Sound off</button><a href="#pieces">Pieces</a><a href="#ask">Enquire</a></header>
+<main><section id="trip"><div id="stage">
+<div class="l" id="wall"></div><div class="lamp" id="lamp"></div>
+<div class="ob s" data-c="0"><img src="img/wet.webp" width="958" height="820" alt="Polished parad shivling on a brass base, wet with water drops"></div>
+<div class="ob ni" data-c="2"><canvas id="bw" width="560" height="560" role="img" aria-label="Soft metal turning from gold to silver under a pestle"></canvas></div>
+<div class="ob s" data-c="3"><img src="img/egg.webp" alt="Mirror-bright parad shivling in a yellow-lined base"></div>
+<div class="ob ni" data-c="4"><canvas id="lf" width="560" height="560" role="img" aria-label="Gold leaf being laid over a parad shivling by hand"></canvas></div>
+<div class="ob s" data-c="5"><img src="img/nag2.webp" alt="Parad shivling with a black serpent raising its hood above it"></div>
+<div class="ob s" data-c="6"><img src="img/wet.webp" alt=""></div>
+<canvas class="l" id="fx" aria-hidden="true"></canvas><img id="pil" src="img/pillar.webp" alt=""><div class="l sh" id="shL"></div><div class="l sh" id="shR"></div><div class="l sh" id="shC"></div>
+<div class="t L" id="t0"><h1>The metal of Mahadev</h1><p>Parad shivlings, made by hand, in a tradition that goes back to the old Shaiva texts.</p><a class="b" href="#ask">Enquire on WhatsApp</a></div>
+<div class="t R" id="t1"><span class="sr" lang="sa">लिङ्ग</span><h2>A sign of the one without form</h2><p>Linga is the Sanskrit word for a sign. Shiva has no beginning, no end and no shape, so devotees bow to a sign that stands for him.</p></div>
+<div class="t L" id="t2"><span class="sr" lang="sa">रस</span><h2>The metal born of Shiva</h2><p>Old Shaiva texts call mercury rasa, and say it was born of Shiva and Gauri. Ground by hand in a bowl, it turns slowly from gold to silver.</p></div>
+<div class="t R" id="t3"><span class="sr" lang="sa">पारद</span><h2>That which carries you across</h2><p class="v" lang="sa">संसारस्य परं पारं दत्तेऽसौ पारदः स्मृतः</p><p>It is called parad because it takes us to the far shore, beyond the cycle of birth and rebirth. The verse is quoted in the Sarva Darshana Sangraha.</p></div>
+<div class="t L" id="t4"><span class="sr" lang="sa">स्वर्ण</span><h2>Gold, laid on by hand</h2><p>A thin sheet of gold leaf is lowered over the shivling, then pressed and rubbed until the metal draws it in.</p></div>
+<div class="t R" id="t5"><span class="sr" lang="sa">नाग</span><h2>The serpent he wears</h2><p>Shiva wears the serpent king Vasuki around his neck. Here the serpent coils around the shivling and raises its hood to shelter it.</p></div>
+<div class="t L" id="t6"><span class="sr" id="num"></span><h2>Choose its weight</h2><p id="wd"></p></div><div id="ws"><button data-w="100">100 g</button><button data-w="250">250 g</button><button data-w="500">500 g</button><a class="b" id="wa" href="#ask">Enquire about 100 g</a><p>Drawn to compare weights, not to actual size.</p></div>
+<div id="dy" aria-label="Chapters"></div></div></section>
+<style>
+.band{position:relative;padding:clamp(84px,10vw,150px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+#pieces{background:radial-gradient(80% 50% at 50% 12%,#7d1c18,#5e1212 45%,#380a0a);padding-top:clamp(130px,13vw,190px)}
+.em{position:absolute;left:0;top:0;width:100%;height:54px}
+#pieces .hd{display:flex;justify-content:space-between;align-items:end;gap:24px 60px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}#pieces .hd p{max-width:38ch;font-size:19px}
+#tr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(50px,6vw,90px) clamp(20px,3vw,44px);align-items:end}
+.p{grid-column:span var(--s)}.p figure{margin:0 0 20px;height:var(--h);display:flex;align-items:flex-end;justify-content:center}
+.p img{max-height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 22px 16px #1a0404c0);transition:transform .8s ease}.p img[src*=rings]{filter:brightness(.82);-webkit-mask:radial-gradient(closest-side,#000 82%,#0000);mask:radial-gradient(closest-side,#000 82%,#0000)}.p:hover img{transform:translateY(-8px)}
+.p p{margin:6px 0 14px;max-width:34ch}
+.p button{min-height:48px;padding:3px 22px 0;border-radius:3px;border:1px solid var(--go);background:none;font-weight:600;cursor:pointer}.p button:hover{background:#fff2}.p button[aria-pressed=true]{background:var(--iv);color:var(--ink)}
+@media(max-width:820px){.p{grid-column:span 12}.p figure{height:min(var(--h),320px)}}
+</style>
+<section class="band" id="pieces"><svg class="em" aria-hidden="true"><defs><pattern id="em" width="48" height="54" patternUnits="userSpaceOnUse"><g fill="none" stroke="#dcb25a" stroke-width="1.5"><path d="M0 3H48M0 9H48M0 46H48"/><path d="M4 9C4 26 14 36 24 42C34 36 44 26 44 9M13 9C13 21 18 28 24 33C30 28 35 21 35 9"/><path d="M-6 9C-6 16-3 22 0 25C3 22 6 16 6 9M42 9C42 16 45 22 48 25C51 22 54 16 54 9"/></g><circle cx="24" cy="50" r="1.8" fill="#dcb25a"/><circle cx="0" cy="50" r="1.8" fill="#dcb25a"/><circle cx="48" cy="50" r="1.8" fill="#dcb25a"/></pattern></defs><rect width="100%" height="54" fill="#2b0808"/><rect width="100%" height="54" fill="url(#em)"/></svg>
+<div class="in"><div class="hd"><h2>For the altar,<br>and to wear</h2><p>Pick the pieces you like. We'll carry them into one WhatsApp message for you.</p></div><div id="tr"></div></div></section>
+
+<style>
+#faith{background:linear-gradient(#120b07b8,#120b07ed),url(img/wall.webp) 50% 0/1500px auto;overflow:hidden}
+#faith .tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,6vw,96px);align-items:start}#faith .tx p{font-size:20px;max-width:54ch}#faith .tx p+p{margin-top:18px}
+#ph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.4vw,34px);margin-top:clamp(48px,6vw,84px)}
+#ph div{padding:2px;background:var(--go)}#ph div,#ph img{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 150' preserveAspectRatio='none'%3E%3Cpath d='M0 150V48C0 40 3 37 6 33C4 24 12 20 19 20C20 11 30 9 36 10C41 9 47 5 50 0C53 5 59 9 64 10C70 9 80 11 81 20C88 20 96 24 94 33C97 37 100 40 100 48V150Z'/%3E%3C/svg%3E");-webkit-mask:var(--m) 0 0/100% 100%;mask:var(--m) 0 0/100% 100%}#ph img{width:100%;aspect-ratio:1/1.5;object-fit:cover;filter:saturate(.85)}
+@media(max-width:820px){#faith .tx{grid-template-columns:minmax(0,1fr)}#ph{grid-template-columns:1fr 1fr}}
+#care{background:var(--as);color:var(--ink)}#care .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(30px,6vw,100px);align-items:center}
+#care p{margin-top:18px;font-size:19px;max-width:46ch}#care ul{list-style:none;margin:0;padding:0}#care li{padding:19px 0 17px;border-bottom:1px solid #23130c4d;display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:4px 24px}#care li:first-child{border-top:1px solid #23130c4d}#care b{font-weight:600}
+@media(max-width:820px){#care .in,#care li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="faith"><div class="in"><div class="tx"><h2>Honoured above every other sign of Shiva</h2><div><p>The Rasarnava, an old text told as a conversation between Shiva and the goddess, places the worship of mercury above the worship of all his other symbols.</p><p>Devotees believe that praying to a parad shivling brings the blessings of Lord Shiva and Mata Parvati, and eases grah dosh and past sins.</p><p>Tradition holds that Ravana, king of Lanka, worshipped one too, and that a pleased Shiva granted him many powers.</p></div></div>
+<div id="ph"><div><img src="img/w1.webp" loading="lazy" alt="Shivling draped with a dark rudraksha mala, surrounded by flowers"></div><div><img src="img/w2.webp" loading="lazy" alt="Shivling with a tripund mark and rose garlands"></div><div><img src="img/w4.webp" loading="lazy" alt="Parad shivling wrapped in a rudraksha mala at the foot of a tree"></div><div><img src="img/w3.webp" loading="lazy" alt="Shivling with Ram written on it in sandalwood paste"></div></div></div></section>
+<section class="band lt" id="care"><div class="in"><div><h2>Look after it</h2><p>Parad is an alloy made with mercury, so it needs a little care. Ask us for the composition and test details of any piece before you buy.</p></div><ul><li><b>Cleaning</b><span>Wipe it with a soft, dry cloth. Skip soaps and polish.</span></li><li><b>Heat</b><span>Keep it well away from flames, diyas and hot surfaces.</span></li><li><b>Offerings</b><span>Don't drink water or milk that has been poured over it.</span></li><li><b>Gold jewellery</b><span>Store them apart. Mercury can mark and weaken gold.</span></li><li><b>Children</b><span>Keep it out of reach of young children.</span></li></ul></div></section>
+
+<style>
+#ask{background:radial-gradient(70% 80% at 20% 30%,#3a2114,#241710 50%,#120b07)}#ask .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+#ask .who{margin-top:20px;font-size:20px}#ask .ph{font-family:"Tiro Devanagari Hindi",serif;font-size:clamp(34px,3.6vw,50px);line-height:1.2;display:block;margin-top:10px;color:var(--go);text-decoration:none;white-space:nowrap}
+fieldset{border:0;padding:0;margin:0 0 24px}legend,label{font-weight:600;margin-bottom:9px;padding:0;display:block}.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button{min-height:46px;padding:3px 18px 0;border-radius:3px;border:1px solid #f7ecd999;background:none;cursor:pointer}.ch button[aria-pressed=true]{background:var(--go);border-color:var(--go);color:var(--ink);font-weight:600}
+input,textarea{display:block;width:100%;min-height:52px;padding:10px 16px 7px;border-radius:3px;border:1px solid #f7ecd999;background:#120b07a6;font-size:18px;margin-bottom:20px}textarea{min-height:84px;resize:vertical}
+#ms{background:#dcf8c9;color:#14240e;border-radius:4px 18px 18px 18px;padding:18px 20px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font:17px/1.5 Mukta,sans-serif;margin:34px 0 18px;max-width:460px}.ac{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){#ask .in{grid-template-columns:minmax(0,1fr)}#ask .in{gap:0}#ask .in>div{display:contents}#ask form{order:1;margin-top:34px}#ms,.ac{order:2}#ms{margin-top:10px}}
+footer{padding:60px max(5vw,18px) 56px;border-top:1px solid #dcb25a73}footer .sr{font-size:clamp(40px,6vw,76px);text-align:center;color:var(--go);margin-bottom:10px}footer p{text-align:center;font-size:16px}
+</style>
+<section class="band" id="ask"><div class="in"><div><h2>Tell us what you're looking for</h2><p class="who">Phone: <span role="img" aria-label="hidden">+91 ••••• •••••</span><br>Email: <span role="img" aria-label="hidden">••••••@••••••</span></p>
+<div id="ms" aria-live="polite"></div><div class="ac"><button class="b" id="go">Send on WhatsApp</button><button class="b o" id="cp">Copy message</button></div><p id="ns" role="status"></p></div>
+<form id="f"><fieldset><legend>Pieces</legend><div class="ch" id="cp1"></div></fieldset><fieldset><legend>Shivling weight</legend><div class="ch" id="cw"></div></fieldset><div id="cu" hidden><label for="cg">Weight you need</label><input id="cg" placeholder="For example, 1 kg"></div><label for="nm">Your name</label><input id="nm" autocomplete="name"><label for="ct">City</label><input id="ct" autocomplete="address-level2"><label for="nt">Anything else</label><textarea id="nt" placeholder="A size, a date or a question"></textarea></form></div></section></main>
+<footer><div class="sr" lang="sa">ॐ नमः शिवाय</div><p>Handmade shivlings and jewellery. Website design by Daksh Jain; the maker's name and contact details are hidden, and nothing is sent.</p><div class="dj-credit"><p><b>Designed and built by Daksh Jain</b></p><nav aria-label="Daksh Jain"><a href="https://dakshjain-indol.vercel.app/">Portfolio</a><a href="mailto:djain_btech23@thapar.edu">Email</a><a href="https://github.com/anbauj">GitHub</a><a href="https://www.linkedin.com/in/daksh-jain-7a3424331">LinkedIn</a></nav><p>© 2026 Daksh Jain</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,t)=>a+(b-a)*t,S=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- sound ---------- */
+let ac,mas,on=false,N,rub;
+function boot(){ac=new(window.AudioContext||webkitAudioContext)();mas=ac.createGain();mas.gain.value=0;const c=ac.createDynamicsCompressor();mas.connect(c).connect(ac.destination);N=ac.createBuffer(1,ac.sampleRate*3,ac.sampleRate);const a=N.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=Math.random()*2-1;
+const s=ac.createBufferSource(),b=ac.createBiquadFilter();rub=ac.createGain();s.buffer=N;s.loop=true;b.type='bandpass';b.frequency.value=1100;b.Q.value=.7;rub.gain.value=0;s.connect(b).connect(rub).connect(mas);s.start();
+let k=0,nt=ac.currentTime+.1;const seq=[98,130.8,130.8,65.4];setInterval(()=>{if(!on)return;if(nt<ac.currentTime)nt=ac.currentTime+.05;while(nt<ac.currentTime+1){string(seq[k++%4],nt);nt+=1.15}},300)}
+function string(f,t){for(let h=1;h<9;h++){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f*h*(1+h*h*.00006);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05/h**.75,t+.05+h*.035);g.gain.exponentialRampToValueAtTime(.0001,t+4.6-h*.25);o.connect(g).connect(mas);o.start(t);o.stop(t+4.7)}}
+function bell(v=.16){if(!on)return;const t=ac.currentTime;[[1,1,5],[2.01,.6,4],[2.74,.45,3],[3.76,.3,2.2],[5.4,.2,1.4]].forEach(([m,a,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=523*m;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*a,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(mas);o.start(t);o.stop(t+d)})}
+function plink(){return;const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(700,t);o.frequency.exponentialRampToValueAtTime(1500,t+.07);g.gain.setValueAtTime(.09,t);g.gain.exponentialRampToValueAtTime(.0001,t+.22);o.connect(g).connect(mas);o.start(t);o.stop(t+.25)}
+$('snd').onclick=()=>{try{if(!ac)boot();on=!on;if(on)ac.resume();mas.gain.setTargetAtTime(on?.8:0,ac.currentTime,.2);if(on)bell()}catch{on=false}$('snd').textContent=on?'Sound on':'Sound off';$('snd').setAttribute('aria-pressed',on)};
+document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():on&&ac.resume()});
+/* ---------- frames ---------- */
+const mk=(c,n)=>Array.from({length:n},(_,i)=>({s:`img/${c}${i>>4}.webp`,k:i&15,i:null})),BF=mk('bowl',60),LF=mk('leaf',37);
+async function loadAll(){const m={};for(const f of[...BF,...LF])(m[f.s]??=[]).push(f);const go=async k=>{const im=new Image;im.src=k;try{await im.decode();const b=window.createImageBitmap?await createImageBitmap(im):im;m[k].forEach(f=>f.i=[b,(f.k&3)*560,(f.k>>2)*560]);dirty=true}catch(e){console.warn('Could not load',k)}};for(const k in m)await go(k)}
+const near=(L,i)=>{for(let d=0;d<L.length;d++){if(L[i-d]?.i)return L[i-d].i;if(L[i+d]?.i)return L[i+d].i}},bx=$('bw').getContext('2d'),lx=$('lf').getContext('2d');let dirty=false,kb=-1,kl=-1;
+function play(c,L,p){const x=cl(p)*(L.length-1),i=Math.floor(x),a=near(L,i),b=near(L,Math.min(L.length-1,i+1));if(!a)return;c.globalAlpha=1;c.drawImage(a[0],a[1],a[2],560,560,0,0,560,560);if(b!=a&&x>i){c.globalAlpha=x-i;c.drawImage(b[0],b[1],b[2],560,560,0,0,560,560);c.globalAlpha=1}}
+/* ---------- layout ---------- */
+const st=$('stage'),fxc=$('fx'),fx=fxc.getContext('2d'),OB=[...document.querySelectorAll('.ob')],TX=[0,1,2,3,4,5,6].map(i=>$('t'+i)),N7=7,STEP=1.45,HOLD=.9,T=10.1,G={};let W,H,por,dpr=1,hw;
+TX.slice(1,6).forEach(e=>e.querySelectorAll('p,h2').forEach(p=>{p.innerHTML=p.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ')}));const WS=TX.map(e=>[...e.querySelectorAll('.w')]),WC=TX.map(()=>-1);
+$('dy').innerHTML=['Start','Linga, the sign','Rasa, the metal','Parad, the far shore','Gold leaf','The serpent','Weights'].map((n,i)=>`<button aria-label="${n}" title="${n}" data-i="${i}"><svg viewBox="0 0 40 40"><path class="f" d="M20 4C25 11 26 15 24.5 19A5 5 0 0 1 15.5 19C14 15 16 11 20 4Z" fill="#ffc65c"/><path d="M3 21C10 25 30 25 37 21C36 31 29 35 20 35S4 31 3 21Z" fill="#8a4a22" stroke="#dcb25a" stroke-width="1.2"/></svg></button>`).join('');
+$('dy').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i*STEP+(b.dataset.i==0?0:.5))};const go=v=>scrollTo({top:$('trip').offsetTop+v*innerHeight,behavior:calm?'auto':'smooth'});
+function size(){W=st.clientWidth;H=st.clientHeight;por=W/H<=1;dpr=Math.min(devicePixelRatio||1,1.5);fxc.width=W*dpr;fxc.height=H*dpr;hw=por?cl(H-335,H*.46,H*.62):H;st.style.setProperty('--hw',hw+'px');
+const a=por?.06:.21;G.x=[1,-1,1,-1,1,-1,0].map(s=>W*(.5+s*a));G.x[6]=W*.5;const P=hw*1.6;let prev=1e9;G.s=G.x.map(x=>{let v=x-P/2;while(v>prev-P*.35)v-=P;return prev=v});G.led=hw*.823;
+G.w={0:Math.min(hw*.6,por?W*.8:W*.36),3:Math.min(hw*.66,por?W*.86:W*.38),5:hw*.29,6:Math.min(hw*.62,W*(por?.8:.3))};
+OB.forEach(e=>{const c=+e.dataset.c;if(e.classList.contains('ni')){e.style.width=hw*.52+'px';e.style.height=hw*.609+'px'}else e.style.width=G.w[c]+'px'});kb=kl=-1;G.r=null}
+/* ---------- walk around the temple ---------- */
+let tt=0,t=0,vis=true,vel=0,wt='',lastC=0,lit=-1;
+const read=()=>{const r=$('trip').getBoundingClientRect();tt=cl(-r.top/innerHeight,0,T);vis=r.bottom>0};addEventListener('scroll',read,{passive:true});
+const WD={100:'Our lightest standard shivling. We also make other weights to order.',250:'The middle of our three standard weights. We also make others to order.',500:'Our heaviest standard shivling. If you need one heavier, we make it to order.'};
+function draw(time,dt){const c=Math.min(6,Math.floor(t/STEP)),loc=t-c*STEP,m=c<6?S(HOLD,STEP,loc):0,x=lp(G.x[c],G.x[Math.min(6,c+1)],m),near=m<.5?c:c+1,dip=Math.sin(m*Math.PI);
+const P=hw*1.6,ws0=lp(G.s[c],G.s[Math.min(6,c+1)],m);$('wall').style.transform=`translateX(${((ws0%P)+P)%P-P}px)`;const fk=calm?1:1+.03*Math.sin(time*7)*Math.sin(time*3.1);$('lamp').style.transform=`translate(${x}px,${hw*.55}px) scale(${fk})`;$('lamp').style.opacity=1-dip*.65;
+for(const e of OB){const k=+e.dataset.c,own=k==0?[0,1]:[k],a=own.includes(c),b=own.includes(c+1);let o=a&&b?1:a?1-S(.4,.54,m):b?S(.46,.6,m):0;e.style.visibility=o>.01?'visible':'hidden';if(o<=.01)continue;e.style.opacity=o;const w=e.offsetWidth,h=e.offsetHeight,ni=e.classList.contains('ni');let sc=1-dip*(a&&b?.05:.12),y=ni?hw*.204:G.led-h;if(k==6)sc*=G.sc||.58;e.style.transformOrigin=ni?'50% 60%':(k==5||k==3?'50% 100%':'60% 100%');const ax=k==0||k==6?.6:.5;e.style.transform=`translate(${x-w*ax}px,${y}px) scale(${sc})`}
+const pw=$('pil').offsetWidth,p=c<6?cl((loc-HOLD+.12)/(STEP-HOLD+.24)):0,p2=loc<.12&&c>0?1-(.12-loc)/(STEP-HOLD+.24):p,pe=$('pil');const on1=p2>0&&p2<1;pe.style.visibility=on1?'visible':'hidden';if(on1)pe.style.transform=`translateX(${lp(W+pw*.2,-pw*1.2,p2)}px)`;
+TX.forEach((e,i)=>{const l=t-i*STEP,o=(i==0?1:S(-.12,.08,l))*(i==6?1:1-S(HOLD-.06,HOLD+.12,l));e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden';if(o>.01){e.style.transform=calm||i==0?'':`translateX(${(1-S(-.12,.2,l))*(e.classList.contains('R')?60:-60)}px)`;const n=calm&&l>-.05?999:Math.ceil(cl((l-.0)/.46)*WS[i].length);if(n!=WC[i]){WC[i]=n;WS[i].forEach((w,j)=>w.classList.toggle('on',j<n))}}});
+const L=(i,l=t-i*STEP)=>(i==0?1:S(-.15,.1,l))*(i==6?1:1-S(HOLD-.05,HOLD+.2,l));$('shL').style.opacity=Math.max(L(0),L(2),L(4));$('shR').style.opacity=Math.max(L(1),L(3),L(5));$('shC').style.opacity=L(6);
+const p1=cl((t-2*STEP+.2)/1.1),q=cl((t-4*STEP+.2)/1.1),qq=q<.88?q/.88*(35/36):lp(35/36,1,S(.88,1,q));if(Math.abs(p1-kb)>.0015||dirty){play(bx,BF,p1);kb=p1}if(Math.abs(qq-kl)>.0015||dirty){play(lx,LF,qq);kl=qq}dirty=false;
+const l6=t-6*STEP,g=l6<.8?lp(100,250,S(.3,.62,l6)):lp(250,500,S(.88,1.2,l6)),n=Math.round(g/5)*5;G.sc=Math.cbrt(g/500);if($('num').textContent!=n+' g')$('num').textContent=n+' g';const ws=$('ws'),wo=S(-.12,.1,l6);ws.style.opacity=wo;ws.style.visibility=wo>.01?'visible':'hidden';
+const k=g<175?'100':g<375?'250':'500';if(k!=wt){wt=k;$('wd').textContent=WD[k];$('wa').textContent=`Enquire about ${k} g`;ws.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w==k))}
+if(near!=lit){lit=near;[...$('dy').children].forEach((b,i)=>{b.classList.toggle('on',i<=near);b.setAttribute('aria-current',i==near)});if(near>lastC)bell(.13);lastC=near}
+if(on&&rub){const water=(1-S(.4,.5,cl(t-STEP-HOLD+.4)))*.025;rub.gain.setTargetAtTime(t>2*STEP-.2&&t<3*STEP-.4?Math.min(.22,Math.abs(vel)*.4):t<STEP+HOLD?water:0,ac.currentTime,.15)}
+air(time,dt,x,c,m)}
+/* ---------- water, dust and incense ---------- */
+const DU=Array.from({length:46},()=>({x:Math.random(),y:Math.random(),z:.3+Math.random()*.7,p:Math.random()*6}));let SP=[];
+function air(time,dt,x,c,m){fx.setTransform(dpr,0,0,dpr,0,0);fx.clearRect(0,0,W,H);if(!calm){for(const d of DU){d.y-=dt*.012*d.z;d.x+=dt*(.004*Math.sin(time*.4+d.p))-vel*dt*.05*d.z;d.x=((d.x%1)+1)%1;if(d.y<0)d.y=1;fx.globalAlpha=(.12+.3*d.z)*(.6+.4*Math.sin(time*.8+d.p));fx.fillStyle='#ffd48a';fx.beginPath();fx.arc(d.x*W,d.y*hw,.7+d.z*1.1,0,7);fx.fill()}
+for(const s of[-1,1])for(let i=0;i<22;i++){const f=(i/22+time*.035)%1,yy=G.led-f*hw*.62,xx=x+s*hw*.2+Math.sin(f*7+time*.5+s)*hw*.035*f,r=hw*(.012+f*.055);const g=fx.createRadialGradient(xx,yy,0,xx,yy,r);g.addColorStop(0,`rgba(255,232,200,${.085*Math.sin(f*3.14)*(1-Math.sin(m*3.14)*.7)})`);g.addColorStop(1,'rgba(255,232,200,0)');fx.globalAlpha=1;fx.fillStyle=g;fx.fillRect(xx-r,yy-r,r*2,r*2)}}
+const wa=c==0?1:c==1?1-S(.05,.35,m):0;if(wa>.01){const sc=1-Math.sin(m*Math.PI)*.05*(c==0?1:0),w=G.w[0],h=w*820/958,px=x+w*.066*sc,top=G.led-h*.985*sc,y0=hw*.225;fx.globalAlpha=wa;fx.lineCap='round';for(const[lw,co]of[[5,'rgba(200,225,240,.18)'],[2.2,'rgba(235,245,250,.75)'],[.9,'#fff']]){fx.lineWidth=lw;fx.strokeStyle=co;fx.beginPath();for(let y=y0;y<=top;y+=6){const xx=px+(calm?0:Math.sin(y*.05-time*9)*.9);y==y0?fx.moveTo(xx,y):fx.lineTo(xx,y)}fx.lineTo(px,top);fx.stroke()}
+if(!calm&&Math.random()<dt*26)SP.push({x:px,y:top,u:(Math.random()-.5)*95,v:-30-Math.random()*70,l:.6});fx.fillStyle='#f2f8fb';SP=SP.filter(p=>{p.v+=420*dt;p.x+=p.u*dt;p.y+=p.v*dt;p.l-=dt;if(p.l<=0)return false;fx.globalAlpha=wa*p.l*1.4;fx.beginPath();fx.arc(p.x,p.y,1.3,0,7);fx.fill();return true})}else SP=[];fx.globalAlpha=1}
+let last=0;function frame(ms){requestAnimationFrame(frame);const dt=Math.min(.05,(ms-last)/1000);last=ms;if(!vis)return;const o=t;t=calm?tt:lp(t,tt,1-Math.exp(-dt*4.5));if(Math.abs(tt-t)<.0004)t=tt;vel=lp(vel,dt?(t-o)/dt:0,.25);draw(ms/1000,dt)}
+$('ws').addEventListener('click',e=>{const w=e.target.dataset?.w;if(w)go(6*STEP+({100:.2,250:.75,500:1.38})[w])});
+$('wa').onclick=()=>{sel.add('Classic shivling');wgt=wt+' g';form()};
+/* ---------- pieces ---------- */
+const PC=[['Sheshnag shivling','nagtop','The serpent coils around the lingam and raises its hood above it.',5,'470px','-2deg'],['Classic shivling','egg','A mirror-bright lingam set in a yellow-lined base.',7,'360px','0deg'],['Pendant','pend','A smooth, domed disc with a mirror finish.',4,'300px','8deg'],['Rings','rings','Domes, pyramids and wrapped bands. Tell us your ring size.',4,'240px','0deg'],['Bracelet','brace','One polished bead on a curb chain with a clasp.',4,'300px','-5deg'],['Bead','bead','Drilled through and ready to string on a thread or mala.',5,'190px','14deg'],['Pendulum','pendulum','A slim, faceted point that hangs from a chain or thread.',7,'170px','-4deg']];
+let wgt='',sel=new Set();
+$('tr').innerHTML=PC.map(([n,i,d,s,h,r])=>`<article class="p" style="--s:${s};--h:${h};--r:${r}"><figure><img src="img/${i}.webp" loading="lazy" alt="${n}"></figure><h3>${n}</h3><p>${d}</p><button data-p="${n}"></button></article>`).join('');
+/* ---------- enquiry ---------- */
+const V=i=>$(i).value.trim();
+function text(){const p=[...sel],needs=p.some(x=>/shivling/i.test(x)),w=wgt=='Another weight'?(V('cg')||'a custom weight'):wgt;let m=`Namaste${V('nm')?`, this is ${V('nm')}${V('ct')?` from ${V('ct')}`:''}`:V('ct')?`, I'm writing from ${V('ct')}`:''}.\n\n`;m+=p.length?`I'd like to know more about:\n${p.map(x=>`• ${x}${/shivling/i.test(x)&&w?` (${w})`:''}`).join('\n')}`:w?`I'd like to know more about a parad shivling (${w}).`:"I'd like to know more about your parad pieces.";if(V('nt'))m+=`\n\n${V('nt')}`;return m}
+function msg(){const m=text();$('ms').textContent=m;$('ns').textContent='';$('cp').textContent='Copy message'}
+function form(){document.querySelectorAll('[data-p]').forEach(b=>{const o=sel.has(b.dataset.p);b.setAttribute('aria-pressed',o);if(b.closest('.p'))b.textContent=o?'Added to enquiry':'Add to enquiry'});$('cw').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==wgt));$('cu').hidden=wgt!='Another weight';msg()}
+$('cp1').innerHTML=PC.map(([n])=>`<button type="button" data-p="${n}">${n}</button>`).join('');$('cw').innerHTML=['100 g','250 g','500 g','Another weight'].map(g=>`<button type="button" data-g="${g}">${g}</button>`).join('');
+document.addEventListener('click',e=>{const p=e.target.closest?.('[data-p]'),g=e.target.closest?.('[data-g]');if(p){const n=p.dataset.p;sel.has(n)?sel.delete(n):(sel.add(n),plink());form()}if(g){wgt=wgt==g.dataset.g?'':g.dataset.g;form();if(wgt=='Another weight')$('cg').focus()}});
+$('f').addEventListener('input',msg);$('f').onsubmit=e=>e.preventDefault();$('go').onclick=()=>{$('ns').textContent='On the live site, this opens WhatsApp with the message ready to send. In this concept, nothing is sent.'};$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('cp').textContent='Copied'}catch{$('cp').textContent='Select the text to copy'}};
+const ids=['cg','nm','ct','nt'],hot=window.claude?.hot;hot?.snapshot(()=>({v:1,s:[...sel],wgt,f:ids.map(i=>$(i).value)}));const start=d=>{if(d?.s){sel=new Set(d.s.filter(n=>PC.some(p=>p[0]==n)));wgt=d.wgt||'';ids.forEach((i,n)=>$(i).value=d.f?.[n]||'')}form()};hot?.ready?hot.ready(start):start(hot?.data);
+/* ---------- go ---------- */
+read();t=tt;size();new ResizeObserver(size).observe(st);document.fonts.ready.then(size);document.querySelector('.ob img').decode().catch(()=>{}).then(()=>{size();loadAll()});$('pil').decode().catch(()=>{});requestAnimationFrame(frame);
+}</script><style>
+/* Designer's mark: a tag on the left edge and a credit in the footer. */
+.dj-tag{position:fixed;z-index:7;left:0;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font:600 12px/1.2 system-ui,sans-serif;letter-spacing:.04em;color:#fff;background:#0a0807b3;padding:14px 7px;border-radius:8px 0 0 8px;text-decoration:none;white-space:nowrap}
+.dj-tag:hover{background:#0a0807}.dj-tag:focus-visible{outline:3px solid #ffc56e;outline-offset:2px}
+@media(max-width:760px){.dj-tag{font-size:10px;padding:10px 1px;letter-spacing:.02em}}
+.dj-credit{margin-top:28px;padding-top:20px;border-top:1px solid;border-color:color-mix(in srgb,currentColor 30%,transparent)}
+footer .dj-credit p{margin:0 0 4px;max-width:none}.dj-credit b{font-size:1.25em}
+.dj-credit nav{display:flex;justify-content:center;flex-wrap:wrap;gap:0 24px}.dj-credit nav a{color:inherit;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+</style><a class="dj-tag" href="https://dakshjain-indol.vercel.app/">Designed by Daksh Jain</a></body></html>
